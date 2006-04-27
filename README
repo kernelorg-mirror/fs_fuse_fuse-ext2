@@ -3,3 +3,6 @@ This is a FUSE filesystem that implements support for ext2
 filesystems, via the standard libext2fs library supplied with
 every copy of e2fsprogs.
 
+The latest version of fuse-ext2 can be found in the git repository
+git://git.kernel.org/pub/scm/linux/kernel/git/jgarzik/fuse-ext2.git
+
