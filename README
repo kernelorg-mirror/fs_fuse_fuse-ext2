@@ -1,0 +1,5 @@
+
+This is a FUSE filesystem that implements support for ext2
+filesystems, via the standard libext2fs library supplied with
+every copy of e2fsprogs.
+
