@@ -278,7 +278,7 @@ int main(int argc, char *argv[])
 		struct fuse_session *se;
 
 		se = fuse_lowlevel_new(&args, &ext2fs_ops,
-				       sizeof(ext2fs_ops), NULL);
+				       sizeof(ext2fs_ops), &ep);
 		if (se != NULL) {
 			if (fuse_set_signal_handlers(se) != -1) {
 				struct fuse_chan *ch = fuse_kern_chan_new(fd);
